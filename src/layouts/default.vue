@@ -21,6 +21,7 @@
       <van-tabbar-item to="/home" icon="home-o">{{ $t('layout.home') }}</van-tabbar-item>
       <van-tabbar-item to="/sort" icon="apps-o">{{ $t('layout.sort') }}</van-tabbar-item>
       <van-tabbar-item to="/cart" icon="shopping-cart-o">{{ $t('layout.cart') }}</van-tabbar-item>
+      <van-tabbar-item to="/deals" icon="discount-o">{{ $t('layout.deals') }}</van-tabbar-item>
       <van-tabbar-item to="/user" icon="user-o">{{ $t('layout.user') }}</van-tabbar-item>
     </van-tabbar>
   </div>
